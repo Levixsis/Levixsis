@@ -2,6 +2,14 @@
 
 I build multiplayer games and tools for the communities around them. I run **DMZ Chronoverse**, a DragonMine Z Minecraft server, and I’m developing a multiplayer game in **Roblox Studio**.
 
+## Minecraft Server Analytics
+
+[Try the interactive demo](https://levixsis.github.io/minecraft-server-analytics/) · [View the source](https://github.com/Levixsis/minecraft-server-analytics)
+
+I built this to answer two questions about a Minecraft server. How many people play together at peak times, and how much time do they spend in the game? A Python script converts dated Java server logs into daily totals. The dashboard runs locally in a browser and can also chart TPS and tick time from a CSV.
+
+[![Server Analytics dashboard with simulated data](https://raw.githubusercontent.com/Levixsis/minecraft-server-analytics/main/preview.png)](https://levixsis.github.io/minecraft-server-analytics/)
+
 ## DMZ Chronoverse
 
 Why did a story reward give me fewer training points than I expected? Which bonuses stack? I maintain a [player wiki](https://levixsis.github.io/chronoverse/) to answer questions like these with worked examples and guides.
