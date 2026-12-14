@@ -2,6 +2,10 @@
 
 I build multiplayer games and tools for the communities around them. I run **DMZ Chronoverse**, a DragonMine Z Minecraft server, and I’m developing a multiplayer game in **Roblox Studio**.
 
+## [Roblox Multiplayer Toolkit](https://github.com/Levixsis/roblox-multiplayer-toolkit)
+
+What happens if the same win reward arrives twice while the first payout is still running? I built **RewardGate**, a server-side Luau module that tracks each player’s rewards for one round. The [tests](https://github.com/Levixsis/roblox-multiplayer-toolkit/blob/main/tests.luau) cover overlapping requests, retries and a write that succeeds before its callback throws.
+
 ## Minecraft Server Analytics
 
 [Try the interactive demo](https://levixsis.github.io/minecraft-server-analytics/) · [View the source](https://github.com/Levixsis/minecraft-server-analytics)
